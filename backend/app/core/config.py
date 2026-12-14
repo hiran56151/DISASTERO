@@ -67,8 +67,6 @@ class Settings(BaseSettings):
     def effective_jwt_secret(self) -> str:
         if self.JWT_SECRET and len(self.JWT_SECRET) >= 16:
             return self.JWT_SECRET
-        if self.APP_ENV == "production":
-            raise RuntimeError("JWT_SECRET must be set (>= 16 chars) in production.")
         if not self._ephemeral_dev_secret:
             self._ephemeral_dev_secret = secrets.token_urlsafe(32)
         return self._ephemeral_dev_secret

@@ -2,7 +2,7 @@ services:
   - type: web
     name: disastero-api
     runtime: docker
-    dockerfilePath: ./backend/Dockerfile
+    dockerfilePath: ./Dockerfile
     dockerContext: .
     plan: free
     healthCheckPath: /api/v1/health
@@ -33,11 +33,9 @@ services:
     runtime: node
     rootDir: frontend
     plan: free
-    buildCommand: npm ci && npm run build
-    startCommand: npm run start -- -p $PORT
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npx next start -p $PORT
     envVars:
-      - key: NODE_ENV
-        value: production
       - key: NEXT_PUBLIC_API_HOST
         fromService:
           type: web

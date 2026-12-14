@@ -18,7 +18,8 @@ from starlette.middleware.base import BaseHTTPMiddleware
 from app.api.v1.router_admin import router as admin_router
 from app.api.v1.router_public import router as public_router
 from app.core.config import get_settings
-from app.core.database import Base, SessionLocal, engine
+from app.core.database import Base, ensure_working_engine
+from app.core import database as db_module
 from app.core.security import redact_sensitive
 from app.repositories.data_repository import seed_database_from_csv, sync_model_versions
 
@@ -44,8 +45,9 @@ class SecurityHeadersMiddleware(BaseHTTPMiddleware):
 async def lifespan(app: FastAPI):
     settings = get_settings()
     settings.DATA_DIR.mkdir(parents=True, exist_ok=True)
-    Base.metadata.create_all(bind=engine)
-    db = SessionLocal()
+    ensure_working_engine()
+    Base.metadata.create_all(bind=db_module.engine)
+    db = db_module.SessionLocal()
     try:
         if (settings.DATA_DIR / "locations.csv").exists():
             seed_database_from_csv(db)

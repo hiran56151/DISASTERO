@@ -107,6 +107,6 @@ def sanitize_user_query(text: str) -> tuple[str, bool, bool]:
 
 def redact_sensitive(text: str) -> str:
     """Redact potential API keys or JWT strings from logs."""
-    text = re.sub(r"(AIza[0-9A-Za-z\-_]{20,}|sk-[0-9A-Za-z\-_]{20,}|AQ\.[0-9A-Za-z\-_]{20,})", "[REDACTED_API_KEY]", text)
+    text = re.sub(r"(AIza[0-9A-Za-z\-_]{20,}|sk-[0-9A-Za-z\-_]{20,}|AQ\.[0-9A-Za-z\-_]{20,}|ghp_[0-9A-Za-z]{20,})", "[REDACTED_API_KEY]", text)
     text = re.sub(r"eyJ[A-Za-z0-9\-_]+\.[A-Za-z0-9\-_]+\.[A-Za-z0-9\-_]+", "[REDACTED_JWT]", text)
     return text

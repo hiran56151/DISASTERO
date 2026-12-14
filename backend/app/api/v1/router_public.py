@@ -15,7 +15,7 @@ from sqlalchemy.orm import Session
 
 from app.core.cache import cache
 from app.core.config import get_settings
-from app.core.database import get_db
+from app.core.database import database_status, get_db
 from app.core.security import create_access_token, get_current_user_optional, verify_password
 from app.integrations.alerts_adapter import ndma_sachet_adapter
 from app.integrations.weather_adapter import nasa_power_adapter, open_meteo_adapter
@@ -63,6 +63,8 @@ def health_check(db: Session = Depends(get_db)) -> dict[str, Any]:
         "app": settings.APP_NAME,
         "environment": settings.APP_ENV,
         "database_connected": True,
+        "database_mode": database_status["mode"],
+        "database_note": database_status["note"] or None,
         "cache_backend": cache.backend_name,
         "records": {"locations": loc_cnt, "historical_events": evt_cnt, "weather_observations": obs_cnt},
         "models_loaded": {"flood": flood_ready, "cyclone": cyclone_ready},
