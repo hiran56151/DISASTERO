@@ -93,6 +93,18 @@ def create_app() -> FastAPI:
 
     app.include_router(public_router, prefix=settings.API_V1_PREFIX)
     app.include_router(admin_router, prefix=settings.API_V1_PREFIX)
+
+    @app.get("/", tags=["root"])
+    def root_index() -> dict[str, str]:
+        return {
+            "service": f"{settings.APP_NAME} API",
+            "status": "running",
+            "docs": "/docs",
+            "health": f"{settings.API_V1_PREFIX}/health",
+            "locations": f"{settings.API_V1_PREFIX}/locations",
+            "note": "This is the DISASTERO FastAPI backend. Deploy the frontend/ Next.js app for the web UI.",
+        }
+
     return app
 
 

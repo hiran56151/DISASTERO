@@ -54,6 +54,10 @@ def test_bad_csv_schema_and_orphan_detection() -> None:
 
 
 def test_health_locations_and_disasters(client: TestClient) -> None:
+    root = client.get("/")
+    assert root.status_code == 200
+    assert root.json()["status"] == "running"
+
     r = client.get("/api/v1/health")
     assert r.status_code == 200
     body = r.json()
