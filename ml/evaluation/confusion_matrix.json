@@ -1,0 +1,32 @@
+{
+  "flood": {
+    "tn": 1497,
+    "fp": 1,
+    "fn": 0,
+    "tp": 46
+  },
+  "cyclone": {
+    "tn": 1498,
+    "fp": 0,
+    "fn": 1,
+    "tp": 17
+  },
+  "extreme_rainfall": {
+    "tn": 1498,
+    "fp": 0,
+    "fn": 0,
+    "tp": 19
+  },
+  "heatwave": {
+    "tn": 1498,
+    "fp": 0,
+    "fn": 1,
+    "tp": 9
+  },
+  "landslide": {
+    "tn": 1498,
+    "fp": 0,
+    "fn": 1,
+    "tp": 3
+  }
+}

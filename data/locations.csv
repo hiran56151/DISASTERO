@@ -1,0 +1,28 @@
+location_id,location_name,district,state,country,latitude,longitude,elevation_m,distance_to_river_km,distance_to_coast_km,population,population_density,drainage_capacity,infrastructure_vulnerability,shelter_count,hospital_count,vulnerability_index,source,is_synthetic
+IND-OD-PURI,Puri,Puri,Odisha,India,19.8135,85.8312,6.0,4.2,1.5,1698730.0,488.0,,0.72,,,0.78,Census of India 2011 / Survey of India Coordinates,False
+IND-OD-KEND,Kendrapara,Kendrapara,Odisha,India,20.5015,86.422,5.0,2.1,12.0,1440361.0,545.0,,0.76,,,0.82,Census of India 2011 / Survey of India Coordinates,False
+IND-OD-BALA,Balasore,Balasore,Odisha,India,21.4934,86.9335,16.0,3.5,11.0,2320529.0,610.0,,0.7,,,0.75,Census of India 2011 / Survey of India Coordinates,False
+IND-OD-JAGA,Jagatsinghpur (Paradip),Jagatsinghpur,Odisha,India,20.2673,86.6095,4.5,2.8,2.2,1136971.0,681.0,,0.79,,,0.84,Census of India 2011 / Survey of India Coordinates,False
+IND-OD-CUTT,Cuttack,Cuttack,Odisha,India,20.4625,85.883,36.0,1.2,58.0,2624470.0,667.0,,0.68,,,0.72,Census of India 2011 / Survey of India Coordinates,False
+IND-OD-GANJ,Gopalpur (Ganjam),Ganjam,Odisha,India,19.2602,84.9061,9.0,6.5,1.0,3529031.0,430.0,,0.71,,,0.76,Census of India 2011 / IMD Observatory Coordinates,False
+IND-AP-VIZA,Visakhapatnam,Visakhapatnam,Andhra Pradesh,India,17.6868,83.2185,14.0,8.0,1.8,4290589.0,384.0,,0.62,,,0.67,Census of India 2011 / Survey of India Coordinates,False
+IND-AP-KAKI,Kakinada,Kakinada,Andhra Pradesh,India,16.9891,82.2475,4.0,5.5,2.5,2092374.0,690.0,,0.7,,,0.75,Census of India 2011 / Survey of India Coordinates,False
+IND-AP-VIJA,Vijayawada,NTR,Andhra Pradesh,India,16.5062,80.648,21.0,1.5,62.0,2218591.0,669.0,,0.66,,,0.71,Census of India 2011 / CWC Krishna Basin Coordinates,False
+IND-AP-SRIK,Srikakulam,Srikakulam,Andhra Pradesh,India,18.2949,83.8938,12.0,2.4,12.0,2703114.0,463.0,,0.72,,,0.74,Census of India 2011 / Survey of India Coordinates,False
+IND-WB-S24P,Canning (South 24 Parganas),South 24 Parganas,West Bengal,India,22.3106,88.6579,4.0,1.1,28.0,8161961.0,819.0,,0.81,,,0.85,Census of India 2011 / Sundarbans Observatory Coordinates,False
+IND-WB-PMED,Digha (Purba Medinipur),Purba Medinipur,West Bengal,India,21.6266,87.5074,5.0,4.8,0.8,5095875.0,1081.0,,0.74,,,0.79,Census of India 2011 / Survey of India Coordinates,False
+IND-WB-KOLK,Kolkata,Kolkata,West Bengal,India,22.5726,88.3639,9.0,1.8,85.0,4496694.0,24306.0,,0.67,,,0.73,Census of India 2011 / IMD Alipore Coordinates,False
+IND-TN-CHEN,Chennai,Chennai,Tamil Nadu,India,13.0827,80.2707,6.7,2.0,3.0,4646732.0,26553.0,,0.68,,,0.75,Census of India 2011 / IMD Nungambakkam Coordinates,False
+IND-TN-CUDD,Cuddalore,Cuddalore,Tamil Nadu,India,11.748,79.7714,5.0,1.6,2.4,2605914.0,709.0,,0.74,,,0.78,Census of India 2011 / Survey of India Coordinates,False
+IND-TN-NAGA,Nagapattinam,Nagapattinam,Tamil Nadu,India,10.7672,79.8449,4.0,2.9,1.5,1616450.0,630.0,,0.76,,,0.8,Census of India 2011 / Survey of India Coordinates,False
+IND-KL-WAYA,Kalpetta / Meppadi (Wayanad),Wayanad,Kerala,India,11.6103,76.0825,780.0,2.2,55.0,817420.0,384.0,,0.71,,,0.76,Census of India 2011 / Western Ghats Elevation Reference,False
+IND-KL-IDUK,Idukki (Painavu),Idukki,Kerala,India,9.8494,76.9681,920.0,3.0,72.0,1108974.0,255.0,,0.72,,,0.75,Census of India 2011 / Survey of India Coordinates,False
+IND-KL-ERNA,Kochi (Ernakulam),Ernakulam,Kerala,India,9.9312,76.2673,5.0,1.9,1.4,3282388.0,1072.0,,0.64,,,0.7,Census of India 2011 / Survey of India Coordinates,False
+IND-AS-DHEM,Dhemaji,Dhemaji,Assam,India,27.4728,94.5784,104.0,2.0,680.0,686133.0,212.0,,0.8,,,0.83,Census of India 2011 / Brahmaputra Floodplain Coordinates,False
+IND-AS-BARP,Barpeta,Barpeta,Assam,India,26.3229,91.0063,35.0,1.8,520.0,1693622.0,742.0,,0.78,,,0.81,Census of India 2011 / Survey of India Coordinates,False
+IND-AS-GUWA,Guwahati (Kamrup Metro),Kamrup Metropolitan,Assam,India,26.1445,91.7362,55.0,1.0,510.0,1253938.0,1313.0,,0.67,,,0.72,Census of India 2011 / CWC Brahmaputra Gauge Reference,False
+IND-MH-MUMB,Mumbai Suburban (Santacruz),Mumbai Suburban,Maharashtra,India,19.0896,72.8656,11.0,2.4,3.5,9356962.0,20980.0,,0.69,,,0.74,Census of India 2011 / IMD Santacruz Observatory Coordinates,False
+IND-MH-RATN,Ratnagiri,Ratnagiri,Maharashtra,India,16.9902,73.312,15.0,4.5,1.5,1615069.0,197.0,,0.63,,,0.68,Census of India 2011 / Survey of India Coordinates,False
+IND-MH-KOLH,Kolhapur,Kolhapur,Maharashtra,India,16.705,74.2433,545.0,1.4,115.0,3876001.0,504.0,,0.66,,,0.7,Census of India 2011 / Panchganga Basin Coordinates,False
+SYN-OD-DELTA,Mahanadi Synthetic Demonstration Gauge,Kendrapara (Synthetic Sub-Basin),Odisha,India,20.38,86.52,3.5,0.9,7.5,145000.0,620.0,0.34,0.78,14.0,3.0,0.81,DISASTERO Synthetic Demo Generator (Seed 42),True
+SYN-SPARSE-01,Upper Basin Sparse Sensor (Coverage Test),Test Sparse District,Assam,India,27.15,94.12,,,640.0,,,,,,,,DISASTERO Synthetic Sparse Coverage Test Station,True

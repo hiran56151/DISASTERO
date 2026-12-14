@@ -1,0 +1,11 @@
+# DISASTERO — Presentation Walkthrough (`DEMO_SCRIPT.md`)
+
+Use this 5-minute end-to-end walkthrough to demonstrate DISASTERO locally (no paid API keys required):
+
+1. **Landing Page (`/`):** Introduce DISASTERO's clean, light civic interface, clear Responsible AI disclaimer, and quick-launch district selector. Select **Puri, Odisha** and **Riverine & Urban Flood** -> click *Analyze Risk & Supporting Evidence*.
+2. **Risk Assessment (`/assess`):** Show the calculated Risk Index (`0–100`), explicit component sub-scores (`Weather`, `Historical`, `Vulnerability`, `Exposure`), SHAP waterfall bar chart explaining *why* each factor increases/decreases risk, historical similarity matches, and Data Coverage transparency (including preserved `NULL` municipal shelter fields rather than fabricated numbers).
+3. **Insufficient Coverage Guardrail (`/assess`):** Switch location to **Upper Basin Sparse Sensor (`SYN-SPARSE-01`)** to show how DISASTERO responsibly returns `Insufficient Data` (`Unknown`) instead of inventing a confident score.
+4. **What-If Scenario Simulator (`/simulator`):** Increase 24h rainfall (`320 mm`) and river stage (`9.5 m`), trigger backend recalculation, and show the `delta_risk_index`, `HYPOTHETICAL SCENARIO` labeling, and out-of-distribution flags.
+5. **Preparedness Planner (`/preparedness`) & AI Assistant (`/assistant`):** Generate a Hospital or Household flood checklist, toggle accessibility needs, track completion progress, and ask the grounded RAG assistant *"What should a hospital prepare before a flood?"* (plus demonstrate `112` emergency escalation on an urgent message).
+6. **Official Alerts (`/alerts`) & Model Validation (`/validation`):** Show live NDMA SACHET CAP RSS status strictly separated from historical risk scores, then open Model Validation Center to inspect real NASA POWER historical events (`30` verified disasters) separated from synthetic baseline (`279` events), confusion matrices, and missed historical event audits.
+7. **Mobile & Offline PWA:** Open Chrome DevTools mobile view (`360px` / `390px`) to show bottom navigation (`Home`, `Map`, `Assess`, `Alerts`, `More`), card layouts with zero overflow, and `/offline` emergency resource library.

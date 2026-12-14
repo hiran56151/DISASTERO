@@ -1,0 +1,22 @@
+{
+  "last_updated": "2026-12-14",
+  "note": "Offline reference guidance only. Never replaces official DDMA/NDMA/IMD emergency warnings.",
+  "helplines": [
+    { "name": "National Emergency Response (ERSS)", "number": "112" },
+    { "name": "Medical / Ambulance", "number": "108 / 102" },
+    { "name": "Fire Services", "number": "101" },
+    { "name": "State EOC Helpline", "number": "1070" },
+    { "name": "District EOC Helpline (confirm locally)", "number": "1077" }
+  ],
+  "flood_actions": [
+    "Evacuate immediately to designated high ground or relief shelter when ordered by authorities.",
+    "Never walk, swim, or drive through moving floodwater.",
+    "Switch off main electricity and close LPG cylinder regulators before leaving if safe.",
+    "Boil or chlorinate water before drinking after floodwater recedes."
+  ],
+  "cyclone_actions": [
+    "Move to an official cyclone shelter or reinforced interior room before gale winds arrive.",
+    "Stay indoors during the calm eye of the cyclone—violent opposing winds resume suddenly.",
+    "Keep away from glass windows, downed wires, and coastal surge zones."
+  ]
+}

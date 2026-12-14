@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "generator": "scripts/build_datasets.py",
+  "real_events_count": 30,
+  "synthetic_events_count": 279,
+  "weather_observations_count": 5562
+}

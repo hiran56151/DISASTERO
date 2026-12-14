@@ -1,0 +1,178 @@
+{
+  "model_version": "2026.1.0",
+  "total_historical_events_in_csv": 309,
+  "total_events_backtested": 309,
+  "missed_real_events": [
+    {
+      "record_id": "EVT-REAL-2011-MAHANADI-CUTT",
+      "location_name": "Cuttack",
+      "hazard_type": "flood",
+      "target_date": "2011-09-12",
+      "risk_score_indicator": 21.1,
+      "evaluation_mode": "rule_fallback_insufficient_prior_data"
+    },
+    {
+      "record_id": "EVT-REAL-2011-MAHANADI-KEND",
+      "location_name": "Kendrapara",
+      "hazard_type": "flood",
+      "target_date": "2011-09-14",
+      "risk_score_indicator": 29.18,
+      "evaluation_mode": "rule_fallback_insufficient_prior_data"
+    },
+    {
+      "record_id": "EVT-REAL-2015-CUDDALORE-FLD",
+      "location_name": "Cuddalore",
+      "hazard_type": "flood",
+      "target_date": "2015-11-16",
+      "risk_score_indicator": 42.13,
+      "evaluation_mode": "rule_fallback_insufficient_prior_data"
+    },
+    {
+      "record_id": "EVT-REAL-2018-KERALA-IDUK",
+      "location_name": "Idukki (Painavu)",
+      "hazard_type": "flood",
+      "target_date": "2018-08-15",
+      "risk_score_indicator": 21.72,
+      "evaluation_mode": "rolling_ml"
+    },
+    {
+      "record_id": "EVT-REAL-2020-NISARGA-RATN",
+      "location_name": "Ratnagiri",
+      "hazard_type": "cyclone",
+      "target_date": "2020-06-03",
+      "risk_score_indicator": 23.57,
+      "evaluation_mode": "rolling_ml"
+    },
+    {
+      "record_id": "EVT-REAL-2022-MANDOUS-CHEN",
+      "location_name": "Chennai",
+      "hazard_type": "cyclone",
+      "target_date": "2022-12-09",
+      "risk_score_indicator": 32.37,
+      "evaluation_mode": "rolling_ml"
+    },
+    {
+      "record_id": "EVT-REAL-2023-MICHAUNG-CHEN",
+      "location_name": "Chennai",
+      "hazard_type": "cyclone",
+      "target_date": "2023-12-05",
+      "risk_score_indicator": 19.53,
+      "evaluation_mode": "rolling_ml"
+    }
+  ],
+  "early_insufficient_prior_data_events": 84,
+  "overall_summary": {
+    "total_evaluated": 3909,
+    "events_total": 309,
+    "non_event_periods": 3600,
+    "events_detected_tp": 300,
+    "events_missed_fn": 9,
+    "false_alarms_fp": 106,
+    "true_negatives_tn": 3494,
+    "recall_event_detection_rate": 0.9709,
+    "false_positive_rate": 0.0294,
+    "false_negative_rate": 0.0291,
+    "precision": 0.7389,
+    "brier_score": 0.0211
+  },
+  "real_events_summary": {
+    "total_evaluated": 3630,
+    "events_total": 30,
+    "non_event_periods": 3600,
+    "events_detected_tp": 23,
+    "events_missed_fn": 7,
+    "false_alarms_fp": 106,
+    "true_negatives_tn": 3494,
+    "recall_event_detection_rate": 0.7667,
+    "false_positive_rate": 0.0294,
+    "false_negative_rate": 0.2333,
+    "precision": 0.1783,
+    "brier_score": 0.0207
+  },
+  "synthetic_events_summary": {
+    "total_evaluated": 3879,
+    "events_total": 279,
+    "non_event_periods": 3600,
+    "events_detected_tp": 277,
+    "events_missed_fn": 2,
+    "false_alarms_fp": 106,
+    "true_negatives_tn": 3494,
+    "recall_event_detection_rate": 0.9928,
+    "false_positive_rate": 0.0294,
+    "false_negative_rate": 0.0072,
+    "precision": 0.7232,
+    "brier_score": 0.0195
+  },
+  "by_hazard": {
+    "flood": {
+      "total_evaluated": 865,
+      "events_total": 145,
+      "non_event_periods": 720,
+      "events_detected_tp": 141,
+      "events_missed_fn": 4,
+      "false_alarms_fp": 17,
+      "true_negatives_tn": 703,
+      "recall_event_detection_rate": 0.9724,
+      "false_positive_rate": 0.0236,
+      "false_negative_rate": 0.0276,
+      "precision": 0.8924,
+      "brier_score": 0.0184
+    },
+    "cyclone": {
+      "total_evaluated": 787,
+      "events_total": 67,
+      "non_event_periods": 720,
+      "events_detected_tp": 64,
+      "events_missed_fn": 3,
+      "false_alarms_fp": 16,
+      "true_negatives_tn": 704,
+      "recall_event_detection_rate": 0.9552,
+      "false_positive_rate": 0.0222,
+      "false_negative_rate": 0.0448,
+      "precision": 0.8,
+      "brier_score": 0.018
+    },
+    "extreme_rainfall": {
+      "total_evaluated": 770,
+      "events_total": 50,
+      "non_event_periods": 720,
+      "events_detected_tp": 49,
+      "events_missed_fn": 1,
+      "false_alarms_fp": 19,
+      "true_negatives_tn": 701,
+      "recall_event_detection_rate": 0.98,
+      "false_positive_rate": 0.0264,
+      "false_negative_rate": 0.02,
+      "precision": 0.7206,
+      "brier_score": 0.0155
+    },
+    "heatwave": {
+      "total_evaluated": 758,
+      "events_total": 38,
+      "non_event_periods": 720,
+      "events_detected_tp": 37,
+      "events_missed_fn": 1,
+      "false_alarms_fp": 0,
+      "true_negatives_tn": 720,
+      "recall_event_detection_rate": 0.9737,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0263,
+      "precision": 1.0,
+      "brier_score": 0.0055
+    },
+    "landslide": {
+      "total_evaluated": 729,
+      "events_total": 9,
+      "non_event_periods": 720,
+      "events_detected_tp": 9,
+      "events_missed_fn": 0,
+      "false_alarms_fp": 54,
+      "true_negatives_tn": 666,
+      "recall_event_detection_rate": 1.0,
+      "false_positive_rate": 0.075,
+      "false_negative_rate": 0.0,
+      "precision": 0.1429,
+      "brier_score": 0.0497
+    }
+  }
+}

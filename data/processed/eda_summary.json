@@ -1,0 +1,71 @@
+{
+  "seed": 42,
+  "locations": {
+    "total": 27,
+    "real_count": 25,
+    "synthetic_count": 2,
+    "states_covered": [
+      "Andhra Pradesh",
+      "Assam",
+      "Kerala",
+      "Maharashtra",
+      "Odisha",
+      "Tamil Nadu",
+      "West Bengal"
+    ],
+    "missing_counts": {
+      "elevation_m": 1,
+      "distance_to_river_km": 1,
+      "population": 1,
+      "population_density": 1,
+      "drainage_capacity": 26,
+      "infrastructure_vulnerability": 1,
+      "shelter_count": 26,
+      "hospital_count": 26,
+      "vulnerability_index": 1
+    }
+  },
+  "historical_events": {
+    "total": 309,
+    "real_count": 30,
+    "synthetic_count": 279,
+    "by_type": {
+      "flood": 145,
+      "cyclone": 67,
+      "extreme_rainfall": 50,
+      "heatwave": 38,
+      "landslide": 9
+    },
+    "by_severity": {
+      "high": 140,
+      "moderate": 120,
+      "critical": 49
+    },
+    "date_min": "1999-10-29",
+    "date_max": "2026-08-26",
+    "missing_counts": {
+      "affected_population": 23,
+      "damage_estimate": 126
+    }
+  },
+  "weather_observations": {
+    "total": 5562,
+    "real_count": 120,
+    "synthetic_count": 5442,
+    "date_min": "1999-10-27",
+    "date_max": "2026-08-27",
+    "mean_quality": 0.9858,
+    "missing_counts": {
+      "rainfall_mm": 10,
+      "rainfall_3day_mm": 24,
+      "rainfall_7day_mm": 24,
+      "wind_speed_kmh": 11,
+      "wind_gust_kmh": 24,
+      "temperature_c": 24,
+      "humidity_percent": 24,
+      "atmospheric_pressure_hpa": 24,
+      "river_water_level_m": 283,
+      "soil_moisture": 270
+    }
+  }
+}
